@@ -1,0 +1,7 @@
+{
+  "name": "Asesor Financiero IA",
+  "description": "Una aplicación para la evaluación de necesidades financieras que ayuda a la comunidad hispana a proporcionar su información para obtener la mejor cotización de seguros de Cesant Consulting y Vantage Insurance en los EE. UU. Incluye un asistente de IA conversacional.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
